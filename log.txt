@@ -1,0 +1,30 @@
+[2025-08-03 23:14:26] Nova woke up.
+[2025-08-04 00:05:31] Command received: play faded on spotify
+[2025-08-04 00:05:34] Opened Spotify search: faded
+[2025-08-04 00:13:27] Command received: wake up
+[2025-08-04 00:13:28] Nova woke up.
+[2025-08-04 00:28:53] Command received: ask: what is the capital of japan?
+[2025-08-04 00:29:01] API call failed or empty response.
+[2025-08-04 00:34:55] Command received: ask: what is the capital of france?
+[2025-08-04 00:35:00] API call failed or empty response.
+[2025-08-04 00:39:27] Command received: ask: what is the capital of japan?
+[2025-08-04 00:39:33] API call failed or empty response.
+[2025-08-04 00:45:39] Command received: ask: what is the capital of japan?
+{
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+[2025-08-04 00:45:44] API call failed or empty response.
+[2025-08-04 01:03:08] Command received: ask: what is the capital of japan?
+{"error":{"message":"mistral/mistral-7b-instruct is not a valid model ID","code":400},"user_id":"user_30mk6ebmGB34HuMICp3elOejT3w"}
+[2025-08-04 01:03:14] OpenRouter API failed or empty response.
+[2025-08-04 01:10:31] Command received: ask: what is the capital of japan?
+{"error":{"message":"mistral/mistral-7b-instruct is not a valid model ID","code":400},"user_id":"user_30mk6ebmGB34HuMICp3elOejT3w"}
+[2025-08-04 01:10:38] API call failed or empty response.
+[2025-08-04 01:14:31] Command received: ask: what is the capital of japan?
+{"id":"gen-1754241273-WH67AcJWhrcWVzcrfCK9","provider":"OpenAI","model":"openai/gpt-3.5-turbo","object":"chat.completion","created":1754241273,"choices":[{"logprobs":null,"finish_reason":"stop","native_finish_reason":"stop","index":0,"message":{"role":"assistant","content":"Tokyo","refusal":null,"reasoning":null}}],"system_fingerprint":null,"usage":{"prompt_tokens":14,"completion_tokens":2,"total_tokens":16,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":0}}}
+[2025-08-04 01:14:37] Nova said: Tokyo

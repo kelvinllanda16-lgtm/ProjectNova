@@ -1,0 +1,8 @@
+{
+    "mood": "",
+    "last_command": "ask: What is the capital of Japan?",
+    "name": "john kelvin llanda",
+    "clean junk": "rm -rf ~/downloads/*",
+    "open settings": "am start -a android.settings.SETTINGS",
+    "good night": "termux-wake-lock && termux-vibrate"
+}
